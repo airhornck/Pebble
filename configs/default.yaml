@@ -1,0 +1,19 @@
+# Pebble Default Configuration
+# Base configuration - can be overridden by user_config.yaml or model_config.yaml/agent_config.yaml
+# Sensitive keys (e.g. *_key, *_secret) are auto-encrypted when saved.
+
+vault:
+  path: configs/vault.db
+  enabled: true
+
+skills:
+  repo_path: skills_repo
+  require_signature: true
+  allow_unsigned: false
+
+channels:
+  cli_enabled: true
+  feishu_enabled: false
+
+env_prefix: PEBBLE_
+debug: false

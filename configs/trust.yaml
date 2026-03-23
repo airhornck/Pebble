@@ -1,0 +1,18 @@
+clawhub:
+  registry: "https://clawhub.ai"
+  # 默认只接受带签名的 skill 包
+  require_signature: true
+  trusted_signers:
+    - id: "official-openclaw"
+      kind: "ed25519"
+      pubkey_pem_path: "configs/keys/clawhub-official-ed25519.pub.pem"
+      # 限制该 key 只用于特定 slug（示例，可按需调整）
+      allowed_slugs:
+        - "skills-stats"
+        - "find-skills-for-clawhub"
+    - id: "your-org"
+      kind: "ed25519"
+      pubkey_pem_path: "configs/keys/your-org-ed25519.pub.pem"
+      allowed_slugs:
+        - "*"  # 代表你自己发布的所有技能
+

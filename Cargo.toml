@@ -1,0 +1,19 @@
+# Pebble escalate: privileged binary for one-shot OS-authenticated commands.
+# Build: cargo build --release  -> target/release/pebble-escalate
+# Phase 3 will implement: signed JSON input, signature verification, OS auth (UAC/sudo), exec.
+
+[package]
+name = "pebble-escalate"
+version = "0.1.0"
+edition = "2021"
+description = "One-shot privilege escalation with OS auth; accepts signed JSON command."
+
+[[bin]]
+name = "pebble-escalate"
+path = "escalate_src/main.rs"
+
+[dependencies]
+# Phase 3: serde_json, signature verification, platform-specific auth
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+windows-sys = { version = "0.59", features = ["Win32_Foundation","Win32_UI_Shell","Win32_Security","Win32_System_Threading","Win32_System_SystemInformation"] }

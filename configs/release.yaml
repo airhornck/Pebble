@@ -1,0 +1,22 @@
+pebble:
+  version: "0.1.0"
+  # TODO: 填写你发布的 Pebble zip 地址
+  url: "https://example.com/releases/pebble-0.1.0.zip"
+  # TODO: 用 sha256sum 算出真实值后替换
+  sha256: "0000000000000000000000000000000000000000000000000000000000000000"
+  # 可选：为整包 zip 做 Ed25519 签名（release 级别）
+  signature:
+    kind: "ed25519"
+    sig_b64: ""  # 可选：zip 的签名（base64）
+    pubkey_pem_path: "configs/keys/pebble-release-ed25519.pub.pem"
+
+pebble_escalate:
+  version: "0.1.0"
+  # TODO: 填写你发布的 pebble-escalate.exe 地址
+  url: "https://example.com/releases/pebble-escalate-0.1.0.exe"
+  sha256: "0000000000000000000000000000000000000000000000000000000000000000"
+  signature:
+    kind: "ed25519"
+    sig_b64: ""  # 可选：exe 的签名（base64）
+    pubkey_pem_path: "configs/keys/pebble-escalate-ed25519.pub.pem"
+

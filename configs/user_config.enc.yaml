@@ -1,0 +1,6 @@
+channels:
+  feishu_enabled: true
+  feishu_app_id: "cli_a92bd218c6f99bd3"
+  feishu_app_secret: "zxCFSwHn0291rjNgyQgaiRybxgKDA1N6"
+  feishu_verification_token: "飞书给的 Verification Token"
+  feishu_encrypt_key: "飞书 Encrypt Key（如未开加密可留空或不写）"

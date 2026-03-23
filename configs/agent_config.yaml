@@ -1,0 +1,35 @@
+# Pebble Agent Configuration
+# Control AI assistant behavior and capabilities
+
+# Execution settings
+execution:
+  # Maximum execution time for a single command (seconds)
+  timeout: 300
+  
+  # Enable/disable sandbox mode (recommended: true)
+  sandbox_enabled: true
+  
+  # Allow privileged execution (requires pebble-escalate)
+  allow_privilege_escalation: true
+
+# Memory settings
+memory:
+  # Enable vault for encrypted storage
+  vault_enabled: true
+  
+  # Maximum conversation history to keep
+  max_history: 100
+
+# Security settings (Pebble-specific)
+security:
+  # Require signed skills
+  require_signature: true
+  
+  # Allow unsigned skills (not recommended)
+  allow_unsigned: false
+  
+  # Enable SSG (Skill Security Gateway)
+  ssg_enabled: true
+  
+  # Audit logging
+  audit_enabled: true

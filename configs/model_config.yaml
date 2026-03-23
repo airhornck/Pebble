@@ -1,0 +1,52 @@
+# Pebble Model Configuration
+
+# Default model settings
+default_model: "ollama"
+
+# Model providers configuration
+models:
+  # Local Ollama (free, privacy-focused)
+  ollama:
+    provider: "ollama"
+    base_url: "http://localhost:11434"
+    model_name: "llama3"
+    enabled: true
+  
+  # OpenAI (GPT-4, GPT-4o)
+  openai:
+    provider: "openai"
+    api_key: "${OPENAI_API_KEY}"
+    base_url: "https://api.openai.com/v1"
+    model_name: "gpt-4o"
+  
+  # Kimi (Moonshot AI - Chinese optimized)
+  kimi:
+    provider: "kimi"
+    api_key: "${KIMI_API_KEY}"
+    base_url: "https://api.moonshot.cn/v1"
+    model_name: "kimi-k2.5"
+  
+  # DeepSeek (Chinese AI - cost effective)
+  deepseek:
+    provider: "deepseek"
+    api_key: "${DEEPSEEK_API_KEY}"
+    base_url: "https://api.deepseek.com/v1"
+    model_name: "deepseek-chat"
+  
+  # Anthropic Claude
+  claude:
+    provider: "anthropic"
+    api_key: "${ANTHROPIC_API_KEY}"
+    base_url: "https://api.anthropic.com"
+    model_name: "claude-3-5-sonnet-20241022"
+  
+  # Google Gemini
+  gemini:
+    provider: "google"
+    api_key: "${GEMINI_API_KEY}"
+    base_url: "https://generativelanguage.googleapis.com/v1"
+    model_name: "gemini-2.0-flash-exp"
+
+# Dual model settings (main + micro)
+main_model: "ollama"      # Primary model for complex tasks
+micro_model: "phi3"      # Lightweight model for extraction/routing
